@@ -21,7 +21,6 @@
         notes: {
             0: {
                 id: 0,
-                user_id: 0,
                 title: "Note To Self",
                 note: "1234"
                 created_at: "",   
@@ -29,7 +28,6 @@
                 },
             1: {
                 id: 1,
-                user_id: ,   
                 title: "are we there yet?",
                 note: "i declare a thumb war",
                 created_at: "",   
@@ -37,15 +35,13 @@
                 },
             2: {
                 id: 2,
-                user_id: 1,   
                 title: "title can be blank?",
                 note: "if note is filled out",
                 created_at: "",   
                 updated_at: ""
                 },
             3: {
-                id: 2,
-                user_id: 1,   
+                id: 2, 
                 title: "if title is empty?",
                 note: "note must be completed",
                 created_at: "",   
@@ -56,8 +52,7 @@
 
         lists: {
             0: {
-                id: 0,
-                user_id: 1,   
+                id: 0, 
                 title: "bro",
                 list_items: "",
                 completed_items: "",
@@ -66,7 +61,6 @@
                 },
             1: {
                 id: 1,
-                user_id: 1,   
                 title: "",
                 list_items: "",
                 completed_items: "",
@@ -75,7 +69,6 @@
                 },
             2: {
                 id: 2,
-                user_id: 0,   
                 title: "",
                 list_items: "",
                 completed_items: "",
